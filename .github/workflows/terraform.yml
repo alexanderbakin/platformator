@@ -22,7 +22,7 @@ env:
   # renovate: datasource=docker depName=ghcr.io/terraform-linters/tflint
   TFLINT_VERSION: v0.50.3
   # renovate: datasource=docker depName=bridgecrew/checkov
-  CHECKOV_VERSION: 3.2.0
+  CHECKOV_VERSION: 3.4.14
 
 jobs:
   terraform:
